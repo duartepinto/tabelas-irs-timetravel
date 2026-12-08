@@ -114,7 +114,12 @@
             <div class="chart-container">
                 <h2 data-i18n="html.deductionsTitle">Comparação de Deduções IRS</h2>
                 <p class="chart-note" data-i18n="html.deductionsNote">Tectos legais de cada dedução, a preços de hoje.</p>
-                <canvas id="deductionsChart"></canvas>
+                <!-- Chart.js sizes the canvas from its parent: keep it alone in a
+                     wrapper, or the heading and note get counted as chart height and
+                     the drawing is squeezed back into the CSS height. -->
+                <div class="deductions-chart-wrapper">
+                    <canvas id="deductionsChart"></canvas>
+                </div>
             </div>
 
             <div class="chart-container chart-container-profile">

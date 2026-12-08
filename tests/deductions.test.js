@@ -251,67 +251,70 @@ const REGIMES = {
     base: [
         [2005, 2005, 1, 3237.41], [2006, 2006, 1, 3334.18], [2007, 2007, 1, 3481.92],
         [2008, 2008, 1, 3680.64], [2009, 2009, 1, 3888], [2010, 2023, 1, 4104],
-        [2024, 2024, 1, 4350.24], [2025, 2025, 1, 4462.15], [2026, 2026, 1, 4587.09]
+        [2024, 2024, 1, 4350.24], [2025, 2025, 1, 4462.15], [2026, 2026, 1, 4587.09],
+        // 2027: IAS 555.39 EUR as computed by the formula; the portaria is pending
+        [2027, 2027, 1, 4743.03]
     ],
     // art. 79.o n.o 1 a): per taxpayer, abolished in 2015. 2005-2006 values are
     // per spouse (50% of RMMG); a single taxpayer got 60%, held in limitSingle.
     personal: [
         [2005, 2005, 1, 187.35], [2006, 2006, 1, 192.95], [2007, 2007, 1, 221.65],
         [2008, 2008, 1, 234.30], [2009, 2009, 1, 247.50], [2010, 2012, 1, 261.25],
-        [2013, 2014, 1, 213.75], [2015, 2026, 1, null]
+        [2013, 2014, 1, 213.75], [2015, 2027, 1, null]
     ],
     // art. 79.o n.o 1 d) then 78.o-A: per dependent. 40% of RMMG to 2010, 40% of
     // the frozen 475 EUR base to 2012, 45% of it to 2014, then fixed amounts.
     dependents: [
         [2005, 2005, 1, 149.88], [2006, 2006, 1, 154.36], [2007, 2007, 1, 161.20],
         [2008, 2008, 1, 170.40], [2009, 2009, 1, 180], [2010, 2012, 1, 190],
-        [2013, 2014, 1, 213.75], [2015, 2015, 1, 325], [2016, 2026, 1, 600]
+        [2013, 2014, 1, 213.75], [2015, 2015, 1, 325], [2016, 2027, 1, 600]
     ],
     // art. 82.o then 78.o-C
-    health: [[2005, 2011, 0.30, Infinity], [2012, 2014, 0.10, 838.44], [2015, 2026, 0.15, 1000]],
+    health: [[2005, 2011, 0.30, Infinity], [2012, 2014, 0.10, 838.44], [2015, 2027, 0.15, 1000]],
     // art. 83.o then 78.o-D: 160% of RMMG, frozen at RMMG(2010) from 2011
     education: [
         [2005, 2005, 0.30, 599.52], [2006, 2006, 0.30, 617.44], [2007, 2007, 0.30, 644.80],
         [2008, 2008, 0.30, 681.60], [2009, 2009, 0.30, 720], [2010, 2014, 0.30, 760],
-        [2015, 2026, 0.30, 800]
+        [2015, 2027, 0.30, 800]
     ],
     // art. 84.o: fixed to 2006, then 85% of RMMG, frozen from 2010
     nursingHome: [
         [2005, 2005, 0.25, 316], [2006, 2006, 0.25, 323], [2007, 2007, 0.25, 342.55],
-        [2008, 2008, 0.25, 362.10], [2009, 2009, 0.25, 382.50], [2010, 2026, 0.25, 403.75]
+        [2008, 2008, 0.25, 362.10], [2009, 2009, 0.25, 382.50], [2010, 2027, 0.25, 403.75]
     ],
     // art. 85.o then 78.o-E
     rent: [
         [2005, 2005, 0.30, 549], [2006, 2006, 0.30, 562], [2007, 2007, 0.30, 574],
         [2008, 2009, 0.30, 586], [2010, 2011, 0.30, 591], [2012, 2012, 0.15, 591],
         [2013, 2023, 0.15, 502], [2024, 2024, 0.15, 600], [2025, 2025, 0.15, 700],
-        [2026, 2026, 0.15, 900]
+        [2026, 2026, 0.15, 900], [2027, 2027, 0.15, 1000]
     ],
     // closed to new contracts from 2012; the series is cut there on purpose
     mortgageInterest: [
         [2005, 2005, 0.30, 549], [2006, 2006, 0.30, 562], [2007, 2007, 0.30, 574],
-        [2008, 2009, 0.30, 586], [2010, 2011, 0.30, 591], [2012, 2026, 0.15, null]
+        [2008, 2009, 0.30, 586], [2010, 2011, 0.30, 591], [2012, 2027, 0.15, null]
     ],
     // EBF art. 21.o: revoked for 2005, restored at 400/350/300 from 2006
-    retirementSavings: [[2005, 2005, 0.20, null], [2006, 2026, 0.20, 400]],
+    retirementSavings: [[2005, 2005, 0.20, null], [2006, 2027, 0.20, 400]],
     // art. 78.o-B
-    familyExpenses: [[2005, 2014, 0.35, null], [2015, 2026, 0.35, 250]],
+    familyExpenses: [[2005, 2014, 0.35, null], [2015, 2027, 0.35, 250]],
     // art. 78.o-H
-    domesticWork: [[2005, 2023, 0.05, null], [2024, 2026, 0.05, 200]],
+    domesticWork: [[2005, 2023, 0.05, null], [2024, 2027, 0.05, 200]],
     // art. 78.o-F, all sharing one 250 EUR household ceiling
-    vatRestaurants: [[2005, 2012, 0.15, null], [2013, 2026, 0.15, 250]],
-    vatMechanic: [[2005, 2012, 0.15, null], [2013, 2026, 0.15, 250]],
-    vatHairdressers: [[2005, 2012, 0.15, null], [2013, 2026, 0.15, 250]],
+    vatRestaurants: [[2005, 2012, 0.15, null], [2013, 2027, 0.15, 250]],
+    vatMechanic: [[2005, 2012, 0.15, null], [2013, 2027, 0.15, 250]],
+    vatHairdressers: [[2005, 2012, 0.15, null], [2013, 2027, 0.15, 250]],
     // n.o 1 e) (services, 15%) from 2016; the medicines modelled here only from
-    // 2020 (Lei 2/2020, 15%), then 22.5% (Lei 75-B/2020) and 35% (Lei 12/2022)
+    // 2020 (Lei 2/2020, 15%), then 22.5% (Lei 75-B/2020), 35% (Lei 12/2022) and
+    // 36% (OE2027)
     vatVet: [
         [2005, 2015, 0, null], [2016, 2019, 0, 250], [2020, 2020, 0.15, 250],
-        [2021, 2021, 0.225, 250], [2022, 2026, 0.35, 250]
+        [2021, 2021, 0.225, 250], [2022, 2026, 0.35, 250], [2027, 2027, 0.36, 250]
     ],
-    vatPublicTransport: [[2005, 2015, 1, null], [2016, 2026, 1, 250]],
-    vatFitness: [[2005, 2020, 0.15, null], [2021, 2023, 0.15, 250], [2024, 2026, 0.30, 250]],
-    vatPress: [[2005, 2022, 1, null], [2023, 2026, 1, 250]],
-    vatCulture: [[2005, 2025, 0.15, null], [2026, 2026, 0.15, 250]]
+    vatPublicTransport: [[2005, 2015, 1, null], [2016, 2027, 1, 250]],
+    vatFitness: [[2005, 2020, 0.15, null], [2021, 2023, 0.15, 250], [2024, 2027, 0.30, 250]],
+    vatPress: [[2005, 2022, 1, null], [2023, 2027, 1, 250]],
+    vatCulture: [[2005, 2025, 0.15, null], [2026, 2027, 0.15, 250]]
 };
 
 test('every category matches the statute in every single year', async () => {
@@ -428,36 +431,41 @@ test('the interest deduction series stops at 2011 on purpose', () => {
     }
 });
 
-test('inflation series means "year Y vs Y-1"', async () => {
+test('inflation series means "prices rose during year Y" (Y -> Y+1)', async () => {
     const { calc } = await ready();
     const inflation = read('inflation_pt.json');
+    const rate = (y) => {
+        const v = inflation[String(y)];
+        return typeof v === 'object' ? v.value : v;
+    };
 
-    // Forward one year applies the TARGET year's rate.
+    // Forward one year applies the SOURCE year's rate (inflation during it).
     assert.equal(
         calc.adjustForInflation(100, 2023, 2024),
-        100 * (1 + inflation['2024'] / 100)
+        100 * (1 + rate(2023) / 100)
     );
-    // Backward one year undoes the SOURCE year's rate.
+    // Backward one year undoes the TARGET year's rate.
     assert.equal(
         calc.adjustForInflation(100, 2023, 2022),
-        100 / (1 + inflation['2023'] / 100)
+        100 / (1 + rate(2022) / 100)
     );
-    // Two years forward compounds both target years, not the source year.
+    // Two years forward compounds the source year and the one after it.
     assert.ok(Math.abs(
         calc.adjustForInflation(100, 2022, 2024) -
-        100 * (1 + inflation['2023'] / 100) * (1 + inflation['2024'] / 100)
+        100 * (1 + rate(2022) / 100) * (1 + rate(2023) / 100)
     ) < 1e-9);
 });
 
 test('inflation data covers every year the app converts between', () => {
     const inflation = read('inflation_pt.json');
     const latest = Math.max(...deductions.map((d) => d.year));
-    // Converting a value into year N euros needs a rate for every year up to N.
-    // A missing year is silently treated as 0% and understates the result.
-    for (let y = 2006; y <= latest; y++) {
+    // Converting a value into year N euros needs the rate of every year before
+    // N (year Y's rate moves Y -> Y+1). A missing year is silently treated as 0%
+    // and understates the result.
+    for (let y = 2005; y < latest; y++) {
         assert.ok(
             Object.prototype.hasOwnProperty.call(inflation, String(y)),
-            `inflation_pt.json is missing ${y}; values in ${y} euros are understated`
+            `inflation_pt.json is missing ${y}; values in ${y + 1} euros are understated`
         );
     }
 });
@@ -1091,7 +1099,7 @@ test('an English visitor gets English charts, badges and notes', async () => {
 
     const proposal = elements.compareYear1Select.children.concat(elements.compareYear2Select.children)
         .map((o) => o.textContent);
-    assert.ok(proposal.includes('2027 (Proposal)'), proposal.join(', '));
+    assert.ok(proposal.includes('2026 (Sep)'), proposal.join(', '));
     assert.ok(elements.sourcesList.children[0].children[1].innerHTML.includes('IRS brackets'));
 });
 

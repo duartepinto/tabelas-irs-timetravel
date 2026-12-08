@@ -1,5 +1,117 @@
 [
   {
+    "year": 2027,
+    "label": "2027",
+    "source": {
+      "url": "https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377352",
+      "backup": "https://web.archive.org/web/20261008153154/https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377352"
+    },
+    "deductions": {
+      "base": {
+        "name": "Base de Deduções",
+        "limit": 4743.03,
+        "percentage": 1.0,
+        "description": "Dedução específica dos rendimentos do trabalho dependente (CIRS art. 25.º n.º 1 a)): 8,54 vezes o valor do IAS. IAS de 2027 = 555.39 € (valor apurado pela fórmula da Lei n.º 53-B/2006 com os dados do INE e noticiado em 30/11/2026; a portaria ainda não foi publicada), logo 8,54 x 555.39 = 4743.03 €. A Lei do OE2027 não altera o art. 25.º (foram rejeitadas propostas do PCP e do BE para o aumentar)."
+      },
+      "dependents": {
+        "name": "Dependentes",
+        "limit": 600,
+        "percentage": 1.0,
+        "description": "CIRS art. 78.º-A n.º 1 a) (Lei n.º 7-A/2016, que substituiu o quociente familiar): 600 € por dependente, mais 126 € até 3 anos, ou 300 € para o segundo dependente e seguintes até 6 anos (Lei n.º 24-D/2022), não cumuláveis."
+      },
+      "familyExpenses": {
+        "name": "Despesas Familiares Gerais",
+        "limit": 250,
+        "percentage": 0.35,
+        "description": "CIRS art. 78.º-B: 35% do valor suportado por qualquer membro do agregado, com o limite global de 250 € POR CADA SUJEITO PASSIVO (500 € num casal). Abrange faturas de qualquer setor EXCETO os que têm dedução própria nos arts. 78.º-C a 78.º-E (saúde, educação, imóveis)."
+      },
+      "domesticWork": {
+        "name": "Trabalho Doméstico",
+        "limit": 200,
+        "percentage": 0.05,
+        "description": "CIRS art. 78.º-H: 5% do valor suportado a título de retribuição pela prestação de trabalho doméstico, com o limite global de 200 €."
+      },
+      "health": {
+        "name": "Saúde",
+        "limit": 1000,
+        "percentage": 0.15,
+        "description": "CIRS art. 78.º-C: 15% do valor suportado com despesas de saúde por qualquer membro do agregado, com o limite global de 1 000 €."
+      },
+      "education": {
+        "name": "Educação",
+        "limit": 800,
+        "percentage": 0.3,
+        "description": "CIRS art. 78.º-D: 30% do valor suportado com despesas de formação e educação, com o limite global de 800 €, elevado em 300 € quando a diferença respeite a rendas de estudante deslocado. Limites inalterados pela Lei do OE2027, que (por propostas aprovadas na especialidade) passa a incluir os serviços de ama, a par das creches e jardins-de-infância, e os bilhetes de avião entre o continente e as regiões autónomas e entre ilhas de estudantes até 25 anos, na parte não reembolsada pelo Mecanismo de Continuidade Territorial."
+      },
+      "rent": {
+        "name": "Habitação - Rendas",
+        "limit": 1000,
+        "percentage": 0.15,
+        "description": "CIRS art. 78.º-E n.º 1 a) e n.º 10: 15% das rendas de habitação própria e permanente, com o limite de 1 000 € aditado pelo Decreto-Lei n.º 97/2026, de 20 de maio, aplicável a partir de 2027 (o seu art. 15.º fixou 900 € para 2026). A Lei do OE2027 não o altera: foram rejeitadas na especialidade as propostas para o subir até 1 500 €."
+      },
+      "nursingHome": {
+        "name": "Lares",
+        "limit": 403.75,
+        "percentage": 0.25,
+        "description": "CIRS art. 84.º: 25% do valor suportado com encargos com lares, com o limite global de 403,75 € (valor nominal fixo desde 2015)."
+      },
+      "retirementSavings": {
+        "name": "PPR/Pensões",
+        "limit": 400,
+        "percentage": 0.2,
+        "description": "EBF art. 21.º n.º 2: 20% dos valores aplicados, com o limite de dedução de 400 € (idade < 35), 350 € (35-50) e 300 € (> 50), por sujeito passivo."
+      },
+      "vatRestaurants": {
+        "name": "IVA - Restauração",
+        "limit": 250,
+        "percentage": 0.15,
+        "description": "CIRS art. 78.º-F. Todas as deduções de IVA em fatura concorrem para UM ÚNICO limite global de 250 € por agregado familiar. 15% do IVA suportado. Secção I - alojamento, restauração e similares."
+      },
+      "vatMechanic": {
+        "name": "IVA - Reparação Automóveis",
+        "limit": 250,
+        "percentage": 0.15,
+        "description": "CIRS art. 78.º-F. Todas as deduções de IVA em fatura concorrem para UM ÚNICO limite global de 250 € por agregado familiar. 15% do IVA suportado. Secção G, classes 4520 (veículos automóveis) e 45402 (motociclos)."
+      },
+      "vatHairdressers": {
+        "name": "IVA - Cabeleireiros",
+        "limit": 250,
+        "percentage": 0.15,
+        "description": "CIRS art. 78.º-F. Todas as deduções de IVA em fatura concorrem para UM ÚNICO limite global de 250 € por agregado familiar. 15% do IVA suportado. Secção S, classe 9602 - cabeleireiros e institutos de beleza."
+      },
+      "vatVet": {
+        "name": "IVA - Veterinários",
+        "limit": 250,
+        "percentage": 0.36,
+        "description": "CIRS art. 78.º-F. Todas as deduções de IVA em fatura concorrem para UM ÚNICO limite global de 250 € por agregado familiar. 36% do IVA de medicamentos de uso veterinário (n.º 6): a Lei do OE2027 sobe-o de 35% para 36%, por proposta do PAN aprovada na especialidade. A atividade veterinária em si (Secção M, classe 75000, alínea e) do n.º 1, aditada pela Lei n.º 7-A/2016) deduz 15%."
+      },
+      "vatPublicTransport": {
+        "name": "IVA - Passes Mensais",
+        "limit": 250,
+        "percentage": 1.0,
+        "description": "CIRS art. 78.º-F. Todas as deduções de IVA em fatura concorrem para UM ÚNICO limite global de 250 € por agregado familiar. 100% do IVA de passes mensais e bilhetes de transportes públicos (n.º 3)."
+      },
+      "vatFitness": {
+        "name": "IVA - Ginásios",
+        "limit": 250,
+        "percentage": 0.3,
+        "description": "CIRS art. 78.º-F. Todas as deduções de IVA em fatura concorrem para UM ÚNICO limite global de 250 € por agregado familiar. 30% do IVA suportado (n.º 8). Secção P, classe 85510 e Secção R, classes 93120 e 93130 (ginásios - fitness)."
+      },
+      "vatPress": {
+        "name": "IVA - Jornais e Revistas",
+        "limit": 250,
+        "percentage": 1.0,
+        "description": "CIRS art. 78.º-F. Todas as deduções de IVA em fatura concorrem para UM ÚNICO limite global de 250 € por agregado familiar. 100% do IVA de assinaturas de jornais e revistas, incluindo digitais (n.º 7)."
+      },
+      "vatCulture": {
+        "name": "IVA - Cultura",
+        "limit": 250,
+        "percentage": 0.15,
+        "description": "CIRS art. 78.º-F. Todas as deduções de IVA em fatura concorrem para UM ÚNICO limite global de 250 € por agregado familiar. 15% do IVA suportado. Alíneas g) a l) do n.º 1, aditadas pela Lei n.º 73-A/2025 (OE2026): comércio a retalho de livros (classe 47610), teatro, música e dança (secção R, classe 90), salas de espetáculos (9004), bibliotecas e arquivos (9101), museus (9102) e monumentos históricos (9103). A Lei do OE2027 acrescenta as atividades de projeção de filmes e de vídeos (bilhetes de cinema), por proposta do PS aprovada na especialidade a 19/11/2026, que o PS justificou como um lapso do OE2026."
+      }
+    }
+  },
+  {
     "year": 2026,
     "label": "2026",
     "source": {
